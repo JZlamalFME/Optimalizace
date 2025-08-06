@@ -1,4 +1,4 @@
-# Fitovani dat
+# Fitovani dat - ?
 
 import numpy as np
 import matplotlib.pyplot as plt
